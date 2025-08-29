@@ -1,0 +1,1 @@
+# js--gerenciador-de-senha
